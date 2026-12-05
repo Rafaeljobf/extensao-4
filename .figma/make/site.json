@@ -1,0 +1,10 @@
+{
+  "description": "Interactive coding simulator that visually demonstrates programming concepts step-by-step, helping students build strong computational thinking skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
