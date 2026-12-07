@@ -680,7 +680,7 @@ export default function App() {
           💻
         </div>
         <div>
-          <h1 className="title">Simulador de Código</h1>
+          <h1 className="title">CodeKids WEB</h1>
           <p className="subtitle">Laboratório visual de programação</p>
         </div>
         <div className="header-right">
@@ -776,9 +776,6 @@ export default function App() {
                 💡 Use <strong>Alterar entrada</strong> para mudar os valores e ver como o algoritmo reage.
               </p>
             )}
-            <p className="tip">
-              ⌨️ Use as teclas <kbd>←</kbd> <kbd>→</kbd> para andar pelos passos.
-            </p>
           </div>
         </aside>
 
@@ -789,16 +786,7 @@ export default function App() {
               {String(index + 1).padStart(2, "0")}/{String(totalSteps).padStart(2, "0")}
             </span>
             <span className="badge">{pendingStep ? "Sua vez de prever 🤔" : HIGHLIGHT_LABEL[badgeKind]}</span>
-            <input
-              type="range"
-              className="scrubber"
-              min={0}
-              max={lastIndex}
-              value={index}
-              aria-label="Passo da simulação"
-              aria-valuetext={`Passo ${index + 1} de ${totalSteps}`}
-              onChange={(e) => goTo(Number(e.target.value))}
-            />
+            
           </div>
 
           <div className="main-scroll">
